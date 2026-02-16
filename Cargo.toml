@@ -1,0 +1,11 @@
+[package]
+name = "textwriter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+binaryfile = { git = "https://github.com/sugarflowers/binaryfile.git" }
+sjis = { git = "https://github.com/sugarflowers/sjis.git" }
+anyhow = "1.0.101"
+
+
